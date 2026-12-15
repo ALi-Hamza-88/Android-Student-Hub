@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#9D4EDD</color>
+    <color name="colorPrimaryDark">#121212</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#121212</color>
+    <color name="gray_text">#A0A0A0</color>
+    <color name="blue_light">#2C2C2C</color>
+    <color name="error_red">#CF6679</color>
+
+    <!-- Dynamic Theme Colors (Dark Mode) -->
+    <color name="bg_page">#121212</color>
+    <color name="bg_surface">#1E1E1E</color>
+    <color name="card_bg">#252525</color>
+    <color name="text_primary">#F0F0F0</color>
+    <color name="text_secondary">#A0A0A0</color>
+    <color name="search_bg_color">#2C2C2C</color>
+    <color name="search_text_color">#FFFFFF</color>
+    <color name="circle_bg_color">#333333</color>
+    <color name="divider_color">#383838</color>
+</resources>

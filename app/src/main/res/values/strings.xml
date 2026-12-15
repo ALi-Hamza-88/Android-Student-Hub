@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">StudentHub</string>
+    <string name="total_students">Total Students: %1$d</string>
+    <string name="search_hint">Search by name or roll...</string>
+    <string name="no_students">No Students Found</string>
+    <string name="add_new_student">Add New Student</string>
+    <string name="update_student">Update Student</string>
+    <string name="save_student">Save Student</string>
+    <string name="full_name">Full Name</string>
+    <string name="roll_number">Roll Number</string>
+    <string name="department">Department</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email_address">Email Address</string>
+    <string name="delete_confirm_title">Delete Student</string>
+    <string name="delete_confirm_msg">Are you sure you want to delete this record?</string>
+    <string name="roll_prefix">Roll: %1$s</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="toggle_dark_mode">Toggle Dark/Light Mode</string>
+</resources>
