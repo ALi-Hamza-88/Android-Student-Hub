@@ -51,23 +51,23 @@ The `DatabaseHelper.java` class manages database creation, database versioning, 
 
 ### Light Theme
 
-![Student Hub Light Theme](screenshots/light-theme.png)
+![Student Hub Light Theme](screenshots/light-theme.jpeg)
 
 ### Dark Theme
 
-![Student Hub Dark Theme](screenshots/dark-theme.png)
+![Student Hub Dark Theme](screenshots/dark-theme.jpeg)
 
 ### Add Student
 
-![Add Student](screenshots/add-student.png)
+![Add Student](screenshots/add-student.jpeg)
 
 ### Edit Student
 
-![Edit Student](screenshots/edit-student.png)
+![Edit Student](screenshots/edit-student.jpeg)
 
 ### Search Student
 
-![Search Student](screenshots/search-student.png)
+![Search Student](screenshots/search-student.jpeg)
 
 ## Main Concepts Demonstrated
 
