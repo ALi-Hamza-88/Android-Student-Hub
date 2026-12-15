@@ -105,7 +105,6 @@ public class MainActivity extends AppCompatActivity {
     private void filter(String text) {
         List<Student> filteredList = dbHelper.searchStudents(text);
         adapter.updateList(filteredList);
-        updateStudentCount(filteredList.size());
         
         if (filteredList.isEmpty()) {
             emptyState.setVisibility(View.VISIBLE);

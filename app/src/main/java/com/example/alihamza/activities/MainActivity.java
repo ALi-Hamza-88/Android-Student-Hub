@@ -99,13 +99,12 @@ public class MainActivity extends AppCompatActivity {
         
         adapter = new StudentAdapter(this, studentList);
         recyclerView.setAdapter(adapter);
-        tvTotalCount.setText("Total Students: " + studentList.size());
+        tvTotalCount.setText(getString(R.string.total_students, studentList.size()));
     }
 
     private void filter(String text) {
         List<Student> filteredList = dbHelper.searchStudents(text);
         adapter.updateList(filteredList);
-        tvTotalCount.setText("Total Students: " + filteredList.size());
         
         if (filteredList.isEmpty()) {
             emptyState.setVisibility(View.VISIBLE);
